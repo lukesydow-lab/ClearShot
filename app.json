@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "ClearShot",
+    "slug": "clearshot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "clearshot",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.clearshot.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "ClearShot needs access to your photos to scan for blurry, duplicate, and low-quality images.",
+        "NSPhotoLibraryAddUsageDescription": "ClearShot needs permission to save compressed photos back to your library."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0a0a0a"
+      },
+      "package": "com.clearshot.app",
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-media-library",
+      [
+        "expo-image-manipulator",
+        {
+          "saveFormat": "jpeg"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
